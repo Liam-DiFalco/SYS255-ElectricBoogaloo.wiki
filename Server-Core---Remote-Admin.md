@@ -17,4 +17,7 @@ _Steps_
 11. At this point the group policy should be applied.
 ***
 
-**Takeaways**
+**Takeaways From this lab**
+- This lab educated me on the solumn fact that Windows Server is going to cause you issues, because of the fact that its Windows
+- Jokes aside this lab was incredibly informational on Network Resource management as well as User-Group management, teaching me how to provide resources to whoever needs it, as well as denying access to those who dont.
+- Also using windows in a completely terminal based application like Windows Core is a new skill, while not completely different than just using cmd, tools like netsh and sconfig are incredibly useful tools to have in my administration toolbox
