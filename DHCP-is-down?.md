@@ -29,7 +29,13 @@
 ### Checking Your work
 - Go to the afflicted workstation(s) and open <del>CMD</del>**POWERSHELL**
 - Type these commands
+<p>
 > ipconfig /release
+</p>
+<p>
 > ipconfig /renew
+</p>
+<p>
 > ipconfig /all
+</p>
 - And the machine should regain internet access again, and hopefully you keep your job
