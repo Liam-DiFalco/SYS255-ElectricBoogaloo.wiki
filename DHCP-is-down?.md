@@ -3,7 +3,7 @@
 ### Plan of action
 
 1. assess the current situation and which machines are down, (Just wks02 in this instance)
-2. Use File Server as new DHCP server
+2. Use File Server as new DHCP server: [this guide for reference](https://learn.microsoft.com/en-us/windows-server/networking/technologies/dhcp/quickstart-install-configure-dhcp-server?tabs=gui)
 3. Ensure that it is Authorized in AD
 4. Celebrate that you dont get fired
 
@@ -40,3 +40,5 @@
 </p>
 
 - And the machine should regain internet access again, and hopefully you keep your job
+
+
