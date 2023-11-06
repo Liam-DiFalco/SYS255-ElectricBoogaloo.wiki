@@ -12,10 +12,6 @@
 - Use PowerShell on the File Server and run command `Install-WindowsFeature DHCP -IncludeManagementTools`
 - Run Command in PowerShell `Add-DHCPServerInDC`and check the output with `Get-DhcpServerInDC`
 - Output should look like this:
-`IPAddress     DnsName` 
-***
-
-`---------     -------`
-***
-
-`10.0.5.8      fs01.liam.liam.local`
+- `IPAddress     DnsName` 
+- `---------     -------`
+- `10.0.5.8      fs01.liam.liam.local`
