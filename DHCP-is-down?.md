@@ -1,1 +1,12 @@
-balls
+## Bob stole the DHCP server and we have to fix it?
+
+### Plan of action
+
+1. assess the current situation and which machines are down, (Just wks02 in this instance)
+2. Use File Server as new DHCP server
+3. Ensure that it is Authorized in AD
+4. Celebrate that you dont get fired
+
+### Steps to enable DHCP
+
+- Use PowerShell on the File Server and run command `Install-WindowsFeature DHCP -IncludeManagementTools`
