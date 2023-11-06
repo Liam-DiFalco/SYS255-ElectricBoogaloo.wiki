@@ -7,7 +7,7 @@
 3. Ensure that it is Authorized in AD
 4. Celebrate that you dont get fired
 
-### Steps to enable DHCP
+### First Steps to enable DHCP (Core)
 
 - Use PowerShell on the File Server and run command `Install-WindowsFeature DHCP -IncludeManagementTools`
 - Run Command in PowerShell `Add-DHCPServerInDC`and check the output with `Get-DhcpServerInDC`
@@ -17,3 +17,10 @@
 - `10.0.5.8      fs01.liam.liam.local`
 - Now set the scope by using the command `Add-DhcpServerv4Scope -Name "[Chose a name]" -StartRange [Starting IP] -EndRange [Ending IP] -SubnetMask [Subnet]`
 - Then set the dns and default gateway `Set-DhcpServerv4OptionValue -dnsserver [DNS IP] -dnsdomain [Domain name] -router [Gateway IP]`
+
+### Setting up DHCP (AD server)
+
+- In the ad server, go to manage and select **Add Roles and Features**
+- Keep the default options until you get to Server Selection, where you select the file server (fs01)
+- And in Server Roles, select DHCP if not already installed and follow the rest of the prompts and install
+- 
