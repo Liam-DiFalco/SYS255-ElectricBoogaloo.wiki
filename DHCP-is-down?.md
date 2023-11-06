@@ -16,4 +16,4 @@
 - `---------     -------`
 - `10.0.5.8      fs01.liam.liam.local`
 - Now set the scope by using the command `Add-DhcpServerv4Scope -Name "[Chose a name]" -StartRange [Starting IP] -EndRange [Ending IP] -SubnetMask [Subnet]`
-- Then set the dns and default gateway`Set-DhcpServerv4OptionValue -dnsserver [DNS IP] -dnsdomain [Domain name] -router [Gateway IP]
+- Then set the dns and default gateway `Set-DhcpServerv4OptionValue -dnsserver [DNS IP] -dnsdomain [Domain name] -router [Gateway IP]`
