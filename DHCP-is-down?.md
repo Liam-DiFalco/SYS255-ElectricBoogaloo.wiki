@@ -15,5 +15,5 @@
 - `IPAddress     DnsName` 
 - `---------     -------`
 - `10.0.5.8      fs01.liam.liam.local`
-- Now set the scope by using the command `Add-DhcpServerv4Scope -Name "[Chose a name]" -StartRange [enter an IP address starting range] -EndRange [Enter an ending IP address for the range -SubnetMask [choose a subnet appropriate for your network]
+- Now set the scope by using the command `Add-DhcpServerv4Scope -Name "[Chose a name]" -StartRange [enter an IP address starting range] -EndRange [Enter an ending IP address for the range -SubnetMask [choose a subnet appropriate for your network]`
 -
