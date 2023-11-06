@@ -22,5 +22,10 @@
 
 - In the ad server, go to manage and select **Add Roles and Features**
 - Keep the default options until you get to Server Selection, where you select the file server (fs01)
-- And in Server Roles, select DHCP if not already installed and follow the rest of the prompts and install
+- And in Server Roles, select **DHCP Manager** if not already installed and follow the rest of the prompts and install
+- Then go to tools > dhcp and manage the dhcp server from there and check your work and make sure your ranges are correct and the file server is authenticated as a dhcp server.
+
+
+### Checking Your work
+- Go to the afflicted workstation(s) and open -CMD-
 - 
