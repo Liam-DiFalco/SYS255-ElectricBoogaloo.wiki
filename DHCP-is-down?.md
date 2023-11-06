@@ -38,4 +38,5 @@
 <p>
 > ipconfig /all
 </p>
+
 - And the machine should regain internet access again, and hopefully you keep your job
