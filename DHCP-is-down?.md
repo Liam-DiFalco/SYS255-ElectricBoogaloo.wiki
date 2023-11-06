@@ -27,5 +27,5 @@
 
 
 ### Checking Your work
-- Go to the afflicted workstation(s) and open -CMD-
+- Go to the afflicted workstation(s) and open <del>CMD</del>**POWERSHELL**
 - 
