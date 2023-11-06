@@ -1,7 +1,5 @@
 # Using a Windows AD server to create a file server (Windows Server Core)
 
-***
-
 ## Adding GPO to my AD Server
 ### Steps
 1. Open Group Policy Management Console in AD server
